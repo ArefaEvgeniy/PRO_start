@@ -8,3 +8,24 @@
 #
 # Через if/elif/else.
 # Через match/case.
+
+color = input("Введіть кольор світлофора: ")
+
+if color == "yellow":
+    print("Очікувати або підготуватися відповідно до навчальної моделі")
+elif color == "green":
+    print("Рух дозволено за умови безпеки")
+elif color == "red":
+    print("Зупинитися")
+else:
+    print("Невідомий сигнал")
+
+match color:
+    case "yellow":
+        print("Очікувати або підготуватися відповідно до навчальної моделі")
+    case "green":
+        print("Рух дозволено за умови безпеки")
+    case "red":
+        print("Зупинитися")
+    case _:
+        print("Невідомий сигнал")
